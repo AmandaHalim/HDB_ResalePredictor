@@ -1,0 +1,62 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+profile_default/
+ipython_config.py
+
+# Data files (too big for git)
+data/*.csv
+data/*.parquet
+data/*.xlsx
+data/*.geojson
+data/raw/
+data/interim/
+data/processed/
+!data/README.md
+
+# Model artefacts and experiment tracking
+models/
+*.pkl
+*.joblib
+*.h5
+*.onnx
+mlruns/
+mlartifacts/
+
+# Secrets and API keys
+.env
+.env.local
+*.pem
+secrets/
+config/secrets.yaml
+
+# Logs and reports
+logs/
+*.log
+reports/figures/*.png
+reports/figures/*.pdf
+!reports/figures/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
